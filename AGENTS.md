@@ -22,8 +22,6 @@ uses an acknowledged IME commit when eligible, otherwise Unicode keystrokes.
 - Never hardcode PII, secrets, credentials, or machine-specific absolute paths.
   Resolve user paths from the home directory and repository paths from the file
   or script location. Discover the active SDK through `xcrun`.
-- Read `~/.steez/repo/docs/code-design.md` when designing code or changing
-  structure or behavior. Follow `~/.steez/repo/docs/writing.md` for writing.
 - Search narrowly with `rg` or `rg --files`. Validate system boundaries and
   remove unused code directly. Tests should cover behavior and regression risk.
 - Split by responsibility when a module becomes hard to reason about. Avoid
